@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zenova Legal – Üzleti jogi iroda, Budapest</title>
+<meta name="description" content="Üzleti jogi iroda ingatlanfejlesztőknek, befektetőknek, finanszírozóknak és nemzetközi vállalatoknak. Ingatlanjog, vállalatfelvásárlás, finanszírozás. Budapest, Bem Center.">
+<meta name="theme-color" content="#22354A">
+<meta name="robots" content="noindex, nofollow"><!-- preview only -->
+<link rel="canonical" href="https://zenovalegal.com/">
+<link rel="alternate" hreflang="hu" href="https://zenovalegal.com/">
+<link rel="alternate" hreflang="en" href="https://zenovalegal.com/en/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2322354A'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Didot,Bodoni 72,Georgia,serif' font-size='40' fill='%23fff'%3EZ%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:title" content="Zenova Legal – Üzleti jogi iroda, Budapest">
+<meta property="og:description" content="Ingatlanjog, vállalatfelvásárlás, finanszírozás. Fejlesztőknek, befektetőknek, finanszírozóknak és nemzetközi vállalatoknak.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1578005077431-ae6d90ba4c48?w=1200&h=630&q=80&auto=format&fit=crop">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Zenova Legal",
+  "url": "https://zenovalegal.com/",
+  "email": "office@zenovalegal.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bem József utca 1/B.",
+    "postalCode": "1027",
+    "addressLocality": "Budapest",
+    "addressCountry": "HU"
+  },
+  "knowsLanguage": ["hu", "en"],
+  "areaServed": "HU"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<!--
+  ÁTADÁSI MEGJEGYZÉSEK
+  - Fotók: Unsplash (Unsplash License), közvetlenül linkelve. Élesítés előtt töltsd le
+    őket a /assets mappába, vagy cseréld saját fotókra:
+      hero ........ photo-1578005077431-ae6d90ba4c48  (Duna-panoráma a hidakkal)
+      rólunk ...... photo-1754220183605-e0b87f52e332  (Margit híd, mögötte Árpád híd és Megyeri híd)
+      nemzetközi .. photo-1616432902940-b7a1acbc60b3  (Országház a budai partról)
+  - Térkép: kulcs nélküli Google Maps beágyazás. Élesben a Maps Embed API-t érdemes
+    használni (ingyenes, API-kulcs kell), vagy statikus térképképet linkkel.
+  - Űrlap: nincs bekötve (lásd a script végén). Kell hozzá backend vagy űrlapszolgáltatás.
+  - Aloldalak, amelyek még nem léteznek: /en/, /impresszum/, /adatkezeles/.
+  - Hiányzó tartalom: 4 portré (Németh, Romsics, Hajzer, Tran), Romsics és Hajzer
+    beosztása, impresszum, adatkezelési tájékoztató, kamarai adatok.
+-->
+<style>
+  /* Layout: light, practical business-law site. Full-bleed Budapest hero with a
+     consultation bar overlapping its lower edge; alternating text/photo splits;
+     audience cards; practice list; team; 3-step process; contact with map.
+     Square corners everywhere; one shadow (the overlapping form). */
+  :root{
+    /* colour */
+    --navy:#22354A;        /* headings, footer, hero wash */
+    --navy-deep:#1A2939;
+    --accent:#3B7C8C;      /* Danube blue-green: buttons, links, icons */
+    --accent-dark:#2E6573;
+    --muted:#5C7184;       /* labels, secondary text */
+    --text:#38464F;        /* body copy */
+    --bg:#FFFFFF;
+    --bg-alt:#F2F5F7;      /* alternate sections, form fields, portrait blocks */
+    --line:#DDE3E8;
+
+    /* type */
+    --sans:"Jost", "Futura", "Century Gothic", system-ui, sans-serif;
+    --didone:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+    --fs-h1:clamp(2.5rem, 1.5rem + 3.6vw, 4.4rem);
+    --fs-h2:clamp(1.9rem, 1.35rem + 1.9vw, 2.75rem);
+    --fs-h3:clamp(1.25rem, 1.12rem + .45vw, 1.45rem);
+    --fs-lead:clamp(1.1rem, 1rem + .35vw, 1.3rem);
+    --fs-body:1.0625rem;
+    --fs-small:.9375rem;
+    --fs-label:.78rem;
+
+    /* space (8px base) */
+    --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px;
+    --section:clamp(72px, 4rem + 4vw, 120px);
+    --gutter:max(20px, min(4.4vw, 64px));
+    --max:1240px;
+    --header:84px;
+    --ease:cubic-bezier(.2,.7,.1,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:var(--header);-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:var(--fs-body);line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit;text-decoration:none}
+  button,input,select,textarea{font:inherit;color:inherit}
+  button{background:none;border:0;cursor:pointer}
+  img{display:block;max-width:100%;height:auto}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  h1,h2,h3{color:var(--navy);font-weight:500;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+  p{text-wrap:pretty}
+
+  .wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--gutter)}
+  .skip{position:absolute;left:var(--s2);top:-60px;z-index:100;background:var(--navy);color:#fff;padding:12px 18px}
+  .skip:focus{top:var(--s2)}
+
+  .label{font-size:var(--fs-label);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);line-height:1.4}
+  .h2{font-size:var(--fs-h2)}
+  .lead{font-size:var(--fs-lead);line-height:1.55;color:var(--muted)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;background:var(--accent);color:#fff;font-size:var(--fs-small);font-weight:500;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;transition:background .2s}
+  .btn:hover{background:var(--accent-dark)}
+  .btn.ghost{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+  .btn.ghost:hover{background:var(--accent);color:#fff}
+  .btn.small{min-height:44px;padding:0 20px}
+  .link{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:500}
+  .link .ar{transition:transform .25s var(--ease)}
+  .link:hover .ar{transform:translateX(4px)}
+
+  /* ---------- Header ---------- */
+  .site-header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 var(--line)}
+  .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);height:var(--header)}
+  .wordmark{display:inline-flex;flex-direction:column;line-height:1;color:var(--navy);flex-shrink:0}
+  .wordmark b{font-family:var(--didone);font-weight:500;font-size:28px;letter-spacing:.07em;font-variation-settings:"opsz" 40}
+  .wordmark small{display:flex;align-items:center;gap:7px;margin-top:6px;font-size:8px;font-weight:500;letter-spacing:.42em;padding-left:.42em}
+  .wordmark small::before,.wordmark small::after{content:"";flex:1;height:1px;background:currentColor}
+  .nav{display:flex;gap:var(--s4);font-size:var(--fs-small);font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+  .nav a{padding:6px 0;box-shadow:inset 0 -2px 0 transparent;transition:box-shadow .2s}
+  .nav a:hover{box-shadow:inset 0 -2px 0 var(--accent)}
+  .nav .nav-contact{display:none}
+  .head-right{display:flex;align-items:center;gap:var(--s3)}
+  .lang{display:flex;align-items:center;gap:8px;font-size:var(--fs-small);font-weight:500;letter-spacing:.06em;color:var(--muted)}
+  .lang [aria-current]{color:var(--navy)}
+  .lang a:hover{color:var(--navy)}
+  .menu-btn{display:none;min-height:44px;font-size:var(--fs-small);font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--navy)}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;background:var(--navy);color:#fff;isolation:isolate}
+  .hero-img{position:absolute;inset:0;z-index:-1;overflow:hidden}
+  .hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg, rgba(26,41,57,.88) 0%, rgba(26,41,57,.66) 45%, rgba(26,41,57,.2) 100%)}
+  .hero .wrap{padding-block:clamp(88px, 5rem + 5vw, 152px) clamp(128px, 7rem + 4vw, 176px)}
+  .hero-text{max-width:40rem;display:flex;flex-direction:column;gap:var(--s3)}
+  .hero h1{color:#fff;font-size:var(--fs-h1);line-height:1.16}
+  .hero .lead{color:rgba(255,255,255,.86);max-width:34em}
+
+  /* open box around "dobozos": drawn once on load, then the lid lifts */
+  .boxed{position:relative;display:inline-block;padding:0 .14em;margin-left:-.04em}
+  .boxed::before{content:"";position:absolute;left:0;right:0;top:.06em;bottom:.02em;border:2px solid rgba(255,255,255,.85);border-top:0;clip-path:inset(0 100% 0 0);animation:wipe 1.1s .5s var(--ease) forwards}
+  .boxed i{position:absolute;top:.06em;height:2px;background:rgba(255,255,255,.85);transform:scaleX(0);transform-origin:left}
+  .boxed .lid-a{left:0;width:70%;animation:grow .45s .35s var(--ease) forwards}
+  .boxed .lid-b{left:70%;right:0;animation:grow .4s 1.45s var(--ease) forwards, lift .9s 1.9s cubic-bezier(.3,1.3,.5,1) forwards}
+  @keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+  @keyframes grow{to{transform:scaleX(1)}}
+  @keyframes lift{from{transform:scaleX(1) rotate(0)}to{transform:scaleX(1) rotate(var(--lid,-7deg))}}
+
+  /* ---------- Consultation form (overlaps hero) ---------- */
+  .consult-wrap{position:relative;z-index:2;margin-top:calc(-1 * clamp(80px, 4rem + 2vw, 104px))}
+  .consult{background:#fff;box-shadow:0 20px 50px rgba(26,41,57,.14);padding:var(--s4);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:var(--s2);align-items:end}
+  .field{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .field label{font-size:var(--fs-label);font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .field input,.field select{width:100%;height:52px;border:1px solid var(--line);border-radius:0;background:var(--bg-alt);padding:0 14px;font-size:16px;appearance:none;transition:border-color .2s, background .2s}
+  .field select{background-image:linear-gradient(45deg,transparent 50%,var(--navy) 50%),linear-gradient(135deg,var(--navy) 50%,transparent 50%);background-position:calc(100% - 20px) 23px,calc(100% - 15px) 23px;background-size:5px 5px;background-repeat:no-repeat;padding-right:40px}
+  .field input:focus,.field select:focus{outline:none;border-color:var(--accent);background:#fff}
+  .field input[aria-invalid="true"]{border-color:#B4483C}
+  .consult-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--s1) var(--s3);padding-top:4px}
+  .check{display:flex;align-items:flex-start;gap:10px;font-size:var(--fs-small);line-height:1.5;cursor:pointer}
+  .check input{appearance:none;flex:none;width:20px;height:20px;margin-top:1px;border:1.5px solid var(--muted);background:#fff;display:grid;place-content:center;cursor:pointer}
+  .check input:checked{background:var(--accent);border-color:var(--accent)}
+  .check input:checked::after{content:"";width:10px;height:6px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+  .check a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+  .form-msg{font-size:var(--fs-small);color:var(--muted)}
+  .form-msg.err{color:#B4483C}
+  .form-msg.ok{color:var(--accent-dark)}
+
+  /* ---------- Sections ---------- */
+  .sec{padding-block:var(--section)}
+  .sec.first{padding-top:calc(var(--section) * .8)}
+  .alt{background:var(--bg-alt)}
+  .sec-head{display:flex;flex-direction:column;gap:var(--s2);max-width:46rem;margin-bottom:var(--s5)}
+
+  .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px, 6vw, 96px);align-items:center}
+  .split.rev > .split-text{order:2}
+  .split-text{display:flex;flex-direction:column;gap:var(--s3);align-items:flex-start}
+  .split-text p{max-width:34em}
+  .split-text .actions{margin-top:var(--s1)}
+  .media{margin:0;min-width:0}
+  .photo{position:relative;aspect-ratio:5/4;max-width:100%;background:var(--bg-alt)}
+  .photo.tall{aspect-ratio:4/5}
+  .photo img{width:100%;height:100%;object-fit:cover}
+  /* caption set like the logo's "— LEGAL —": two rules, the place between them */
+  .cap{display:flex;align-items:center;gap:18px;margin-top:20px;font-size:.875rem;font-weight:400;letter-spacing:.08em;color:var(--muted);opacity:.8;line-height:1.4;text-align:center}
+  .cap::before,.cap::after{content:"";flex:1;height:1px;background:currentColor;opacity:.55}
+  /* section eyebrows carry the rule from the logo's "— LEGAL —" */
+  .split-text > .label,.sec-head > .label{display:inline-flex;align-items:center;gap:12px}
+  .split-text > .label::before,.sec-head > .label::before{content:"";width:28px;height:1.5px;background:var(--accent)}
+  .note{border-left:2px solid var(--accent);padding:4px 0 4px 20px;color:var(--navy);font-size:1.125rem;line-height:1.6}
+
+  .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3) var(--s4);width:100%;max-width:34em;padding-top:var(--s3);border-top:1px solid var(--line)}
+  .facts dt{margin-bottom:4px}
+  .facts dd{color:var(--navy)}
+
+  /* Audience cards */
+  .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3)}
+  .card{display:grid;grid-template-columns:minmax(0,1fr) 36px;grid-template-rows:auto 1fr auto;gap:var(--s2) var(--s3);background:#fff;border:1px solid var(--line);padding:var(--s4);transition:border-color .2s}
+  .card:hover{border-color:var(--accent)}
+  .card h3{font-size:var(--fs-h3);align-self:center}
+  .card svg{width:36px;height:36px;stroke:var(--accent);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .card p{grid-column:1;font-size:var(--fs-small);line-height:1.6}
+  .card .more{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding-top:var(--s2);border-top:1px solid var(--line);font-size:var(--fs-small);font-weight:500;color:var(--accent)}
+  .card .more .ar{transition:transform .25s var(--ease)}
+  .card:hover .more .ar{transform:translateX(4px)}
+
+  /* Practice areas */
+  .practice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px, 5vw, 72px)}
+  .pa{display:flex;flex-direction:column;gap:10px;padding-block:var(--s4);border-top:1px solid var(--line)}
+  .pa h3{font-size:var(--fs-h3)}
+  .pa p{font-size:var(--fs-small);line-height:1.65}
+  .pa .who{color:var(--muted)}
+  .pa .who a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;transition:text-decoration-color .2s}
+  .pa .who a:hover{text-decoration-color:var(--accent)}
+  .pa.cta{background:var(--bg-alt);border-top-color:var(--accent);padding-inline:var(--s3)}
+
+  /* Team */
+  .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5) var(--s4)}
+  .person{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .portrait{aspect-ratio:4/5;max-width:100%;margin-bottom:var(--s2);background:var(--bg-alt);overflow:hidden;display:flex;align-items:center;justify-content:center}
+  .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+  .portrait .ini{font-family:var(--didone);font-size:clamp(3rem, 2rem + 3vw, 4.5rem);color:#C3CED8;letter-spacing:.04em;font-variation-settings:"opsz" 60}
+  .portrait.join{background:var(--navy);align-items:flex-end;justify-content:flex-start;padding:var(--s4)}
+  .portrait.join p{font-size:var(--fs-h3);line-height:1.3;color:#fff;max-width:12em}
+  .person h3{font-size:var(--fs-h3)}
+  .person .areas{font-size:var(--fs-small);color:var(--muted)}
+
+  /* Process: a real sequence, so it is numbered */
+  .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);list-style:none;counter-reset:step}
+  .steps li{display:flex;flex-direction:column;gap:10px;border-top:3px solid var(--accent);padding-top:var(--s3)}
+  .steps li::before{counter-increment:step;content:counter(step) ". lépés";font-size:var(--fs-label);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .steps h3{font-size:var(--fs-h3)}
+  .steps p{font-size:var(--fs-small)}
+
+  /* Contact */
+  .contact-list{display:grid;gap:var(--s3);width:100%}
+  .contact-list dt{margin-bottom:4px}
+  .contact-list dd{font-size:1.125rem;color:var(--navy);line-height:1.5}
+  .contact-list dd.plain{font-size:var(--fs-body);color:var(--text)}
+  .mail{color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+  .copy{margin-left:12px;font-size:var(--fs-label);font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:4px 0;border-bottom:1px solid var(--line)}
+  .copy:hover{color:var(--navy);border-color:var(--navy)}
+  .actions{display:flex;flex-wrap:wrap;gap:var(--s2)}
+  .map{position:relative;aspect-ratio:5/4;max-width:100%;background:var(--bg-alt);overflow:hidden}
+  .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.02) brightness(1.03)}
+  .map-card{position:absolute;left:0;bottom:0;max-width:calc(100% - var(--s4));background:#fff;padding:var(--s2) var(--s3);box-shadow:0 -1px 0 var(--line);font-size:var(--fs-small);line-height:1.5;color:var(--navy)}
+  .map-card b{display:block;font-weight:500}
+
+  /* Footer */
+  footer{background:var(--navy);color:rgba(255,255,255,.72);font-size:var(--fs-small)}
+  .foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:var(--s4);padding-block:var(--s6) var(--s5)}
+  .foot-grid .wordmark{color:#fff;margin-bottom:var(--s2)}
+  .foot-grid h2{font-size:var(--fs-label);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:12px}
+  .foot-grid ul{list-style:none;display:grid;gap:6px}
+  .foot-grid a:hover{color:#fff}
+  .foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s1) var(--s3);padding-block:var(--s3);border-top:1px solid rgba(255,255,255,.14);font-size:.875rem;color:rgba(255,255,255,.55)}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+    .boxed::before{clip-path:none}
+    .boxed i{transform:none}
+    .boxed .lid-b{transform:rotate(var(--lid,-7deg))}
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 1080px){
+    .consult{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .consult > .btn{grid-column:1/-1}
+    .consult > .field:nth-child(3){grid-column:1/-1}
+    .team{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width: 900px){
+    .nav{display:none}
+    .menu-btn{display:block}
+    .site-header.open .nav{display:flex;position:fixed;inset:var(--header) 0 0 0;background:#fff;flex-direction:column;gap:var(--s1);padding:var(--s4) var(--gutter);font-size:1.6rem;letter-spacing:0;text-transform:none}
+    .site-header.open .nav .nav-contact{display:block}
+    .split,.practice,.cards,.steps{grid-template-columns:minmax(0,1fr)}
+    .split.rev > .split-text{order:0}
+    .photo.tall{aspect-ratio:5/4}
+    .split{gap:var(--s5)}
+    .hero-img::after{background:linear-gradient(180deg, rgba(26,41,57,.72) 0%, rgba(26,41,57,.84) 100%)}
+  }
+  @media (max-width: 600px){
+    :root{--header:68px}
+    .wordmark b{font-size:23px}
+    .head-cta{display:none}
+    .consult{grid-template-columns:minmax(0,1fr);padding:var(--s3)}
+    .team,.facts,.foot-grid{grid-template-columns:minmax(0,1fr)}
+    .card{padding:var(--s3)}
+    .map{aspect-ratio:4/5}
+    .copy{margin:8px 0 0;display:block}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+
+<header class="site-header" id="top">
+  <div class="wrap">
+    <a href="#top" class="wordmark" aria-label="Zenova Legal, ugrás az oldal tetejére"><b>ZENOVA</b><small>LEGAL</small></a>
+    <nav class="nav" id="nav" aria-label="Fő navigáció">
+      <a href="#rolunk">Rólunk</a>
+      <a href="#kinek">Kinek dolgozunk</a>
+      <a href="#szakteruletek">Szakterületek</a>
+      <a href="#csapat">Csapatunk</a>
+      <a href="#kapcsolat" class="nav-contact">Kapcsolat</a>
+    </nav>
+    <div class="head-right">
+      <div class="lang" aria-label="Nyelv">
+        <span aria-current="true">HU</span><span aria-hidden="true">|</span><a href="/en/" hreflang="en" lang="en">EN</a>
+      </div>
+      <a href="#kapcsolat" class="btn small head-cta">Kapcsolat</a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menü</button>
+    </div>
+  </div>
+</header>
+
+<main id="tartalom">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1578005077431-ae6d90ba4c48?w=1800&q=80&auto=format&fit=crop"
+           srcset="https://images.unsplash.com/photo-1578005077431-ae6d90ba4c48?w=900&q=75&auto=format&fit=crop 900w,
+                   https://images.unsplash.com/photo-1578005077431-ae6d90ba4c48?w=1800&q=80&auto=format&fit=crop 1800w,
+                   https://images.unsplash.com/photo-1578005077431-ae6d90ba4c48?w=2600&q=80&auto=format&fit=crop 2600w"
+           sizes="100vw" width="1800" height="1200" alt="" fetchpriority="high">
+    </div>
+    <div class="wrap">
+      <div class="hero-text">
+        <h1 id="hero-title">Nem hiszünk a <span class="boxed">dobozos<i class="lid-a" aria-hidden="true"></i><i class="lid-b" aria-hidden="true"></i></span> megoldásokban.</h1>
+        <p class="lead">Ingatlanfejlesztőknek, befektetőknek, finanszírozóknak és nemzetközi vállalatoknak. Személyre szabott üzleti jogi szolgáltatás magyarul és angolul.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap consult-wrap">
+    <form class="consult" id="consult" novalidate aria-label="Konzultáció kérése">
+      <div class="field"><label for="c-name">Név</label><input id="c-name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="c-mail">E-mail</label><input id="c-mail" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="c-topic">Témakör</label>
+        <select id="c-topic" name="topic">
+          <option>Ingatlanjog</option>
+          <option>Vállalatfelvásárlás, társasági jog</option>
+          <option>Finanszírozás</option>
+          <option>Állami támogatások</option>
+          <option>Kereskedelmi jog, munkajog</option>
+          <option>Egyéb</option>
+        </select>
+      </div>
+      <button type="submit" class="btn">Konzultációt kérek</button>
+      <div class="consult-foot">
+        <label class="check"><input type="checkbox" id="c-consent" name="consent" required> <span>Elolvastam és elfogadom az <a href="/adatkezeles/">adatkezelési tájékoztatót</a>.</span></label>
+        <p class="form-msg" id="form-msg" aria-live="polite">Adatait csak a kapcsolatfelvételhez használjuk.</p>
+      </div>
+    </form>
+  </div>
+
+  <section class="sec first" id="rolunk" aria-labelledby="rolunk-title">
+    <div class="wrap split">
+      <div class="split-text">
+        <p class="label">Rólunk</p>
+        <h2 class="h2" id="rolunk-title">Üzleti jogi tanácsadás, amely a projekttel együtt halad</h2>
+        <p class="lead">Jogilag és üzletileg is megalapozott struktúrák, egyedi ügyletekre szabva.</p>
+        <p>Komplex és innovatív üzleti jogi szolgáltatást nyújtunk, személyre szabott megoldásokat kínálva egyedi problémákra. Olyan együttműködéseket és struktúrákat alakítunk ki, amelyek stabil alapot teremtenek ügyfeleink hosszú távú üzleti céljaihoz.</p>
+        <p class="note">Egy fejlesztés vagy akvizíció során a telekszerzéstől a finanszírozáson át a zárásig ugyanaz a csapat dolgozik az ügyön, így nem kell több irodát koordinálnia.</p>
+        <div class="actions"><a href="#szakteruletek" class="btn">Szakterületeink</a></div>
+      </div>
+      <figure class="media">
+        <div class="photo tall">
+        <img style="object-position:50% 72%" src="https://images.unsplash.com/photo-1754220183605-e0b87f52e332?w=1200&q=80&auto=format&fit=crop"
+             srcset="https://images.unsplash.com/photo-1754220183605-e0b87f52e332?w=700&q=75&auto=format&fit=crop 700w,
+                     https://images.unsplash.com/photo-1754220183605-e0b87f52e332?w=1200&q=80&auto=format&fit=crop 1200w"
+             sizes="(max-width: 900px) 100vw, 50vw" width="1200" height="960" loading="lazy"
+             alt="A Margit híd a budai partról, mögötte az Árpád híd és a Megyeri híd">
+        </div>
+        <figcaption class="cap">Margit híd · Budapest</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec alt" id="kinek" aria-labelledby="kinek-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Kinek dolgozunk</p>
+        <h2 class="h2" id="kinek-title">Négy ügyfélkör, amelynek ügyleteit a legjobban ismerjük</h2>
+      </div>
+      <div class="cards">
+        <a class="card" href="#szakteruletek">
+          <h3>Ingatlanfejlesztők</h3>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28h24M7 28V14h8v14M15 28V8h10v20M3 8h22M21 8V4M10 18h2M10 22h2M19 12h2M19 16h2M19 20h2"/></svg>
+          <p>Telekszerzés, projektcég-struktúra, építési és bérleti szerződések, értékesítés. A fejlesztés minden szakaszában ugyanaz a csapat.</p>
+          <span class="more">Ingatlanjog <span class="ar" aria-hidden="true">→</span></span>
+        </a>
+        <a class="card" href="#szakteruletek">
+          <h3>Befektetők</h3>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28h24M6 22l7-7 5 4 9-10M21 9h6v6"/></svg>
+          <p>Jogi átvilágítás, cég- és ingatlanakvizíció asset deal és share deal formában, társasági struktúra, befektetői megállapodások.</p>
+          <span class="more">Vállalatfelvásárlás <span class="ar" aria-hidden="true">→</span></span>
+        </a>
+        <a class="card" href="#szakteruletek">
+          <h3>Finanszírozók</h3>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13h24M16 4l12 6H4zM7 13v11M12 13v11M20 13v11M25 13v11M3 28h26"/></svg>
+          <p>Ingatlan- és akvizíciófinanszírozás hitelezői oldalon, biztosítéki csomagok, bankjogi és felügyeleti kérdések.</p>
+          <span class="more">Finanszírozás <span class="ar" aria-hidden="true">→</span></span>
+        </a>
+        <a class="card" href="#szakteruletek">
+          <h3>Nemzetközi vállalatok</h3>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M4 16h24M16 4c4 4 4 20 0 24M16 4c-4 4-4 20 0 24"/></svg>
+          <p>Magyarországi beruházás, leányvállalat és napi működés jogi háttere, angol nyelvű kapcsolattartással.</p>
+          <span class="more">Kereskedelmi jog <span class="ar" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="szakteruletek" aria-labelledby="szak-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Szakterületek</p>
+        <h2 class="h2" id="szak-title">Öt terület, egy csapat</h2>
+      </div>
+      <div class="practice">
+        <div class="pa">
+          <h3>Ingatlanjog</h3>
+          <p>Az ingatlanügyletek teljes köre, az összetett adásvételi struktúrák megtervezésétől és a bérleti konstrukciók kialakításától az ingatlanjogi átvilágításokig, lakó- és üzleti célú fejlesztésekben.</p>
+          <p class="who">Kollégák: <a href="#csapat">dr. Szilvási Tamás</a>, <a href="#csapat">dr. Németh Szilárd</a>, <a href="#csapat">dr. Tran Róbert</a></p>
+        </div>
+        <div class="pa">
+          <h3>Vállalatfelvásárlások és társasági jog</h3>
+          <p>Cég- és üzletrész-adásvételek, jogi átvilágítás, tranzakciós dokumentáció, szindikátusi és joint venture szerződések, az ajánlattól a zárásig.</p>
+          <p class="who">Kollégák: <a href="#csapat">dr. Szilvási Tamás</a>, <a href="#csapat">dr. Németh Szilárd</a></p>
+        </div>
+        <div class="pa">
+          <h3>Finanszírozás</h3>
+          <p>Ingatlan- és akvizíciófinanszírozás hitelezői és adósi oldalon, biztosítéki struktúrák, bankjogi és pénzügyi szabályozási kérdések.</p>
+          <p class="who">Kollégák: <a href="#csapat">dr. Németh Szilárd</a>, <a href="#csapat">dr. Hajzer László Miklós</a>, <a href="#csapat">dr. Tran Róbert</a>, <a href="#csapat">dr. Romsics Richárd</a></p>
+        </div>
+        <div class="pa">
+          <h3>Állami támogatások</h3>
+          <p>Nagyberuházások és fejlesztések állami és uniós támogatási kérdései, a konstrukció kiválasztásától a támogatási szerződésig és az elszámolásig.</p>
+          <p class="who">Kolléga: <a href="#csapat">dr. Romsics Richárd</a></p>
+        </div>
+        <div class="pa">
+          <h3>Kereskedelmi jog és munkajog</h3>
+          <p>Kereskedelmi szerződések, beszállítói és forgalmazói konstrukciók, valamint a napi működés munkajogi kérdései hazai és nemzetközi vállalatoknak.</p>
+          <p class="who">Kolléga: <a href="#csapat">dr. Hajzer László Miklós</a></p>
+        </div>
+        <div class="pa cta">
+          <h3>Nem találja a témáját?</h3>
+          <p>Írja le röviden, miben kér segítséget, és megmondjuk, melyik kollégánk tud a leggyorsabban érdemben válaszolni.</p>
+          <a class="link" href="#kapcsolat">Kapcsolatfelvétel <span class="ar" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" aria-labelledby="intl-title">
+    <div class="wrap split rev">
+      <div class="split-text">
+        <p class="label">Nemzetközi ügyfeleknek</p>
+        <h2 class="h2" id="intl-title">Magyar jog, angol nyelvű ügyintézés</h2>
+        <p>Külföldi befektetők és vállalatok magyarországi ügyleteiben a teljes kommunikációt és dokumentációt angolul is vezetjük, a magyar jogi követelményeket pedig érthetően, döntésre alkalmas formában foglaljuk össze.</p>
+        <dl class="facts">
+          <div><dt class="label">Nyelvek</dt><dd>Magyar, angol</dd></div>
+          <div><dt class="label">Iroda</dt><dd>Bem Center, Budapest II.</dd></div>
+        </dl>
+        <a href="#kapcsolat" class="link" lang="en">Contact us in English <span class="ar" aria-hidden="true">→</span></a>
+      </div>
+      <figure class="media">
+        <div class="photo">
+        <img src="https://images.unsplash.com/photo-1616432902940-b7a1acbc60b3?w=1200&q=80&auto=format&fit=crop"
+             srcset="https://images.unsplash.com/photo-1616432902940-b7a1acbc60b3?w=700&q=75&auto=format&fit=crop 700w,
+                     https://images.unsplash.com/photo-1616432902940-b7a1acbc60b3?w=1200&q=80&auto=format&fit=crop 1200w"
+             sizes="(max-width: 900px) 100vw, 50vw" width="1200" height="960" loading="lazy"
+             alt="Az Országház a Duna budai partjáról nézve">
+        </div>
+        <figcaption class="cap">Országház · Budapest</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" id="csapat" aria-labelledby="csapat-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Csapatunk</p>
+        <h2 class="h2" id="csapat-title">Öt ügyvéd, egymást kiegészítő szakterületekkel</h2>
+      </div>
+      <div class="team">
+        <article class="person">
+          <div class="portrait"><img src="assets/szilvasi-tamas.jpg" width="529" height="606" loading="lazy" alt="dr. Szilvási Tamás portréja"></div>
+          <h3>dr. Szilvási Tamás</h3>
+          <p class="areas">Ingatlanjog, vállalatfelvásárlások, városfejlesztés</p>
+        </article>
+        <article class="person">
+          <div class="portrait"><span class="ini" aria-hidden="true">NSz</span></div>
+          <h3>dr. Németh Szilárd</h3>
+          <p class="areas">Ingatlanjog, finanszírozás, vállalatfelvásárlások</p>
+        </article>
+        <article class="person">
+          <div class="portrait"><span class="ini" aria-hidden="true">RR</span></div>
+          <h3>dr. Romsics Richárd</h3>
+          <p class="areas">Állami támogatások, nagyberuházások, finanszírozás</p>
+        </article>
+        <article class="person">
+          <div class="portrait"><span class="ini" aria-hidden="true">HL</span></div>
+          <h3>dr. Hajzer László Miklós</h3>
+          <p class="areas">Bankjog, finanszírozás, kereskedelmi jog</p>
+        </article>
+        <article class="person">
+          <div class="portrait"><span class="ini" aria-hidden="true">TR</span></div>
+          <h3>dr. Tran Róbert</h3>
+          <p class="areas">Ingatlanfinanszírozás, akvizíciófinanszírozás, pénzügyi szabályozás</p>
+        </article>
+        <article class="person">
+          <div class="portrait join"><p>Ügyvédjelölteket és ügyvédeket keresünk.</p></div>
+          <h3>Csatlakozna hozzánk?</h3>
+          <p class="areas">Önéletrajzát a <a class="mail" href="mailto:office@zenovalegal.com?subject=Karrier">office@zenovalegal.com</a> címre várjuk.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" aria-labelledby="folyamat-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">Hogyan dolgozunk</p>
+        <h2 class="h2" id="folyamat-title">Az első megkereséstől a zárásig</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Első egyeztetés</h3><p>Megismerjük az ügyletet és az üzleti célt, és megmondjuk, milyen jogi kérdésekkel kell számolni.</p></li>
+        <li><h3>Struktúra és ajánlat</h3><p>Javaslatot teszünk a konstrukcióra, a csapatra, az ütemezésre és a díjazásra.</p></li>
+        <li><h3>Végrehajtás és zárás</h3><p>Tárgyalunk, dokumentálunk és lezárjuk az ügyletet, a zárás utáni teendőkkel együtt.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="kapcsolat" aria-labelledby="kapcsolat-title">
+    <div class="wrap split">
+      <div class="split-text">
+        <p class="label">Kapcsolat</p>
+        <h2 class="h2" id="kapcsolat-title">Keressen minket bizalommal</h2>
+        <p class="lead">Egyedi jogi vagy üzleti kérdésben írjon nekünk, vagy egyeztessen időpontot a Bem Centerben lévő irodánkba.</p>
+        <dl class="contact-list">
+          <div><dt class="label">Cím</dt><dd>1027 Budapest, Bem József utca 1/B.<br>Bem Center</dd></div>
+          <div><dt class="label">E-mail</dt><dd><a class="mail" id="mail" href="mailto:office@zenovalegal.com">office@zenovalegal.com</a><button type="button" class="copy" id="copy">Másolás</button></dd></div>
+          <div><dt class="label">Megközelítés</dt><dd class="plain">Batthyány tér (M2, H5), Margit híd budai hídfő (4-es, 6-os villamos)</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="btn" href="mailto:office@zenovalegal.com">E-mail küldése</a>
+          <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Budapest%2C%20Bem%20J%C3%B3zsef%20utca%201" target="_blank" rel="noopener">Útvonaltervezés</a>
+        </div>
+      </div>
+      <figure class="map">
+        <iframe title="Térkép: Zenova Legal, Bem Center, 1027 Budapest, Bem József utca 1/B." loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Budapest%2C%20Bem%20J%C3%B3zsef%20utca%201&amp;z=17&amp;hl=hu&amp;output=embed"></iframe>
+        <figcaption class="map-card"><b>Bem Center</b>A Margit híd budai hídfőjétől néhány perc sétára</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="wordmark" aria-hidden="true"><b>ZENOVA</b><small>LEGAL</small></span>
+        <p>Üzleti jogi iroda ingatlanfejlesztőknek, befektetőknek, finanszírozóknak és nemzetközi vállalatoknak.</p>
+      </div>
+      <div>
+        <h2>Iroda</h2>
+        <p>Bem Center<br>1027 Budapest,<br>Bem József utca 1/B.</p>
+      </div>
+      <div>
+        <h2>Kapcsolat</h2>
+        <ul>
+          <li><a href="mailto:office@zenovalegal.com">office@zenovalegal.com</a></li>
+          <li><a href="/en/" hreflang="en" lang="en">English version</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Jogi információk</h2>
+        <ul>
+          <li><a href="/impresszum/">Impresszum</a></li>
+          <li><a href="/adatkezeles/">Adatkezelési tájékoztató</a></li>
+          <li><a href="/impresszum/#kamara">Kamarai adatok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Zenova Legal</span>
+      <span>Az oldalon szereplő információk nem minősülnek jogi tanácsadásnak.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const header = document.querySelector('.site-header');
+  const menuBtn = document.querySelector('.menu-btn');
+  const setMenu = (open) => {
+    header.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.textContent = open ? 'Bezárás' : 'Menü';
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  menuBtn.addEventListener('click', () => setMenu(!header.classList.contains('open')));
+  document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+  // Consultation form. TODO: connect to a backend or form service, then replace the
+  // "not connected" message with the real success state.
+  const form = document.getElementById('consult');
+  const msg = document.getElementById('form-msg');
+  const setMsg = (text, kind) => { msg.textContent = text; msg.className = 'form-msg' + (kind ? ' ' + kind : ''); };
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const { name, email, consent } = form.elements;
+    [name, email].forEach(el => el.removeAttribute('aria-invalid'));
+    if (!name.value.trim()) { name.setAttribute('aria-invalid', 'true'); setMsg('Adja meg a nevét.', 'err'); name.focus(); return; }
+    if (!email.value || !email.validity.valid) { email.setAttribute('aria-invalid', 'true'); setMsg('Adjon meg érvényes e-mail-címet, például nev@ceg.hu.', 'err'); email.focus(); return; }
+    if (!consent.checked) { setMsg('A küldéshez fogadja el az adatkezelési tájékoztatót.', 'err'); consent.focus(); return; }
+    setMsg('Az űrlap még nincs bekötve, ezért az adatok nem kerültek elküldésre.', 'ok');
+  });
+
+  // Copy e-mail address
+  const copyBtn = document.getElementById('copy');
+  const mail = document.getElementById('mail');
+  copyBtn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(mail.textContent); copyBtn.textContent = 'Másolva'; }
+    catch { const r = document.createRange(); r.selectNodeContents(mail); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copyBtn.textContent = 'Kijelölve'; }
+    setTimeout(() => { copyBtn.textContent = 'Másolás'; }, 2000);
+  });
+</script>
+</body>
+</html>
